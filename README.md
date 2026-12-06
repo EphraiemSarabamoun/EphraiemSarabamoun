@@ -1,5 +1,5 @@
 ## Ephraiem Sarabamoun
-<a href="https://scholar.google.com/citations?user=t0Oobl4AAAAJ&hl=en&oi=ao">Google Scholar</a> / <a href="https://www.linkedin.com/in/epsarabamoun/">LinkedIn</a>
+<a href="https://www.linkedin.com/in/epsarabamoun/">LinkedIn</a> / <a href="https://x.com/epsarabamoun">X</a> / <a href="https://www.scipolitic.com/">Personal Website</a> / <a href="https://scholar.google.com/citations?user=t0Oobl4AAAAJ&hl=en&oi=ao">Google Scholar</a>
 
 ---------------
 ### <ins>Interests</ins>
