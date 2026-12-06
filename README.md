@@ -3,12 +3,13 @@
 
 ---------------
 ### <ins>Interests</ins>
-* Deep Learning
-* Nanomaterials
+* AI Loyalty/Corrigibility
+* Automated AI Alignment Research
 
 ---------------
 ### <ins>Work Experience</ins>
-* **Aug 2024 - Present**: Software Engineer @<a href="https://www.capitalone.com/">Capital One</a>
+* **Nov 2026 - Present**: AI Safety Researcher @<a href="https://www.humanityfirstresearch.org/">Humanity First Research</a>
+* **Aug 2024 - Sep 2026**: Software Engineer @<a href="https://www.capitalone.com/">Capital One</a>
 
 ---------------
 ### <ins>Education</ins>
